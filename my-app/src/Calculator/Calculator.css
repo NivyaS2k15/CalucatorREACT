@@ -1,0 +1,159 @@
+/* Calculator.css */
+
+.calculator {
+  background-color: #f0f0f0;
+  border: 2px solid #ccc;
+  border-radius: 10px;
+  width: 320px;
+  margin: 0 auto;
+  padding: 20px;
+  box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.2);
+}
+
+.display {
+  font-size: 36px;
+  text-align: right;
+  padding: 10px;
+  background-color: #fff;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  margin-bottom: 10px;
+  min-height: 60px;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  word-break: keep-all;
+  overflow: scroll;
+}
+
+.buttons {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  grid-gap: 10px;
+}
+
+.button {
+  width: 100%;
+  height: 60px;
+  font-size: 24px;
+  cursor: pointer;
+  background-color: #4f8391;
+  border: 1px solid #80587c;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.button:hover {
+  background-color: #4e0d0d;
+}
+
+.buttonnew {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  grid-gap: 10px;
+}
+
+.buttonnew .button {
+  width: 100%;
+  height: 60px;
+  font-size: 24px;
+  cursor: pointer;
+  background-color: #e0e0e0;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.buttonnew .button:hover {
+  background-color: #100e97;
+}
+
+
+
+#decimal:hover {
+
+  background-color: #da2d2d;
+
+}
+#decimal{
+  background: #be0505;
+}
+
+#three:hover {
+
+  background-color: #5d7a5d;
+}
+#two:hover {
+
+  background-color: #14db14;
+}
+#one:hover {
+
+  background-color: #182e18;
+}
+#four:hover {
+
+  background-color: #5d7a5d;
+}
+#five:hover {
+
+  background-color: #eb7b13;
+}
+#six:hover {
+
+  background-color: #db9a0d;
+}
+#seven:hover {
+
+  background-color: #2e6e5e;
+}
+
+#eight:hover {
+
+  background-color: #232188;
+}
+#nine:hover {
+
+  background-color: #8f2870;
+}
+
+#divide :hover {
+
+  background-color: #6d9c94;
+}
+#subtract :hover {
+
+  background-color: #5421b1;
+}
+
+#clear:hover {
+
+  background-color: #8f2870;
+}
+#multiply :hover {
+
+  background-color: #612ac9;
+}
+
+
+
+
+
+
+.display {
+  max-height: 500px; /* Set your desired maximum height */
+  word-wrap: break-word;
+  overflow:scroll;
+   /* Enable vertical scrolling if the content exceeds the height */
+  width: 100%; /* Optionally set the width to 100% */
+  padding: 10px; /* Add padding for better appearance */
+  border: 1px solid #ccc; /* Optionally add a border for better separation */
+  border-radius: 5px; /* Optionally add border-radius for rounded corners */
+  
+
+}
+
